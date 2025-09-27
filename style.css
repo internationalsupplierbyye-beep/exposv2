@@ -21,4 +21,5 @@
 .invoice-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.brandline{font-weight:700;display:flex;align-items:center;gap:6px}
 .inv-title{font-size:22px;font-weight:800}.inv-sub{color:var(--muted);font-size:12px}.sep{opacity:.5}
 .inv-table{width:100%;border-collapse:collapse;margin:12px 0}.inv-table th,.inv-table td{border:1px solid var(--border);padding:8px 10px;text-align:left}
-.inv-table th{width:40%;background:rgba(255,255,255,.03)}@media print{body{background:white}.topbar,.container,.footer{display:none!important}.invoice{position:static;background:none}.invoice-card{border:none}}
+.inv-table th{width:40%;background:rgba(255,255,255,.03)}
+@media print{body{background:white}.topbar,.container,.footer{display:none!important}.invoice{position:static;background:none}.invoice-card{border:none}}
